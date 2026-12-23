@@ -71,7 +71,6 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 - [Microsoft](https://commerce.microsoft.com/PaymentHub/Help/Right?helppagename=CSV_BitcoinHowTo.htm), για πελάτες στην Αμερική
 - [Expedia](http://www.expedia.com/Checkout/BitcoinTermsAndConditions) και στην Ελλάδα
 - [Περιοδικό Fortune](https://subscription.timeinc.com/storefront/site/fo-20for1999ccar1214bc.html)
-- [Wikipedia](https://wikimediafoundation.org/wiki/Ways_to_Give#bitcoin), για δωρεές
 - [UNICEF](https://www.unicef.org/press-releases/unicef-launches-cryptocurrency-fund)
 
 ### <a name="treasuries"></a>Ποιες εισηγμένες σε χρηματιστήριο εταιρείες έχουν μετατρέψει τα αποθεματικά τους σε Bitcoin;
@@ -301,7 +300,7 @@ ii) στο πλαίσιο των Ε.Λ.Π. αποτιμάται στο αποσ�
 - Η [ACNT](https://acnt.gr) ασχολείται με θέματα φορολογίας κρυπτονομισμάτων
 - Το [stampd](https://stampd.io)
 - Το [BlockHero](https://blockhero.ai) portfolio tracker
-- Ένα από τα τρία ερευνητικά κέντρα της [IOHK](https://iohk.io/team/) βρίσκεται στην Αθήνα
+- Ένα από τα τρία ερευνητικά κέντρα της [IOHK](https://www.iog.io/) βρίσκεται στην Αθήνα
 - Η [Bcash Greece](https://bcash.gr) φτιάχνει Bitcoin ATMs
 - Η [mytracknet](https://www.mytracknet.com)
 - Η [BLOCK.CO](https://block.co)

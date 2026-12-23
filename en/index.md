@@ -71,7 +71,7 @@ Cryptocurrency in Greece is currently only regulated by the the [Hellenic Capita
 - [ACNT](https://acnt.gr) offers cryptocurrency taxation advice
 - [stampd](https://stampd.io)
 - The [BlockHero](https://blockhero.ai) portfolio tracker
-- One of [IOHK](https://iohk.io/team/)'s three research centres is in Athens
+- One of [IOHK](https://www.iog.io/)'s three research centres is in Athens
 - [Bcash Greece](https://bcash.gr) makes Bitcoin ATMs
 - [mytracknet](https://www.mytracknet.com)
 - [BLOCK.CO](https://block.co)
