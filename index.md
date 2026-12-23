@@ -116,7 +116,7 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 
 ### <a name="bitcoin.org"></a>Που μπορώ να μάθω περισσότερα για το Bitcoin;
 
-Η επίσημη σελίδα ενημέρωσης για το Bitcoin είναι το [bitcoin.org](https://bitcoin.org). Η σελίδα [Bitcoin Resources του Jameson Lopp](https://lopp.net/bitcoin.html) είναι επίσης πολύ χρήσιμη. Στα Αγγλικά, το [LearnBitcoin](https://www.learnbitcoin.com/journey) προσφέρει μια εισαγωγή στο Bitcoin σε έξι κεφάλαια.
+Η επίσημη σελίδα ενημέρωσης για το Bitcoin είναι το [bitcoin.org](https://bitcoin.org). Η σελίδα [Bitcoin Resources του Jameson Lopp](https://lopp.net/bitcoin.html) είναι επίσης πολύ χρήσιμη. Στα Αγγλικά, το [LearnBitcoin](https://www.learnbitcoin.com/journey) προσφέρει μια εισαγωγή στο Bitcoin σε έξι κεφάλαια. Στα Ελληνικά, το Cryptonomy εξηγεί [τι είναι το Bitcoin και πώς λειτουργεί](https://www.cryptonomy.gr/ekpaidefsi/btc-ti-einai-to-bitcoin).
 
 ### <a name="books"></a>Ποια βιβλία να διαβάσω για το Bitcoin;
 
@@ -223,7 +223,7 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 
 ### <a name="tax"></a>Πώς φορολογούνται τα κρυπτονομίσματα στην Ελλάδα;
 
-Σύμφωνα με τον νόμο [5354/2026](https://search.et.gr/fek/?fekId=808028) τα κέρδη από τη ρευστοποίηση κρυπτονομισμάτων (crypto-to-fiat) φορολογούνται με 10% και το εισόδημα από δανεισμό, staking και yield farming φορολογείται με 15%. Ισχύει για τα κέρδη από 2027-01-01. Από την 2026-11-10 ισχύει αμνηστία 12 μηνών για τη δήλωση παλαιών κερδών, σύμφωνα με το άρθρο 49.
+Σύμφωνα με τον νόμο [5354/2026](https://search.et.gr/fek/?fekId=808028) τα κέρδη από τη ρευστοποίηση κρυπτονομισμάτων (crypto-to-fiat) φορολογούνται με 10% και το εισόδημα από δανεισμό, staking και yield farming φορολογείται με 15%. Ισχύει για τα κέρδη από 2027-01-01. Από την 2026-11-10 ισχύει αμνηστία 12 μηνών για τη δήλωση παλαιών κερδών, σύμφωνα με το άρθρο 49. Για μια εκτίμηση του φόρου υπάρχει ο δωρεάν [υπολογιστής του Cryptonomy](https://www.cryptonomy.gr/ergaleia/ypologistis-forou-kryptonomismaton).
 
 ### <a name="accounting"></a>Πώς αντιμετωπίζονται τα κρυπτονομίσματα στα Ελληνικά Λογιστικά Πρότυπα;
 
