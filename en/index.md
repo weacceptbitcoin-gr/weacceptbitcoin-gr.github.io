@@ -47,7 +47,7 @@ Always compare the exchange rate and fees. Some of the buy & sell methods below 
 
 ### <a name="tax"></a>How are cryptocurrencies taxed in Greece?
 
-According to [law 5354/2026](https://search.et.gr/fek/?fekId=808028) capital gains from the disposal of cryptocurrencies (crypto-to-fiat) are taxed at 10%. Income from lending, staking and yield farming are taxed at 15%. Applies to gains from 2027-01-01. There is a 12-month amnesty for declaring past gains starting from 2026-11-10, according to article 49 of the law.
+According to [law 5354/2026](https://search.et.gr/fek/?fekId=808028) capital gains from the disposal of cryptocurrencies (crypto-to-fiat) are taxed at 10%. Income from lending, staking and yield farming are taxed at 15%. Applies to gains from 2027-01-01. There is a 12-month amnesty for declaring past gains starting from 2026-11-10, according to article 49 of the law. For an estimate of the tax, there is a free [calculator by Cryptonomy](https://www.cryptonomy.gr/en/tools/greek-crypto-tax-calculator).
 
 ### <a name="localbanks"></a>Do Greek and Cypriot banks impose restrictions?
 
@@ -71,7 +71,7 @@ Cryptocurrency in Greece is currently only regulated by the the [Hellenic Capita
 - [ACNT](https://acnt.gr) offers cryptocurrency taxation advice
 - [stampd](https://stampd.io)
 - The [BlockHero](https://blockhero.ai) portfolio tracker
-- One of [IOHK](https://iohk.io/team/)'s three research centres is in Athens
+- One of [IOHK](https://www.iog.io/)'s three research centres is in Athens
 - [Bcash Greece](https://bcash.gr) makes Bitcoin ATMs
 - [mytracknet](https://www.mytracknet.com)
 - [BLOCK.CO](https://block.co)

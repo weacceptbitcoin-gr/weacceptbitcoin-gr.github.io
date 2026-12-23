@@ -71,7 +71,6 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 - [Microsoft](https://commerce.microsoft.com/PaymentHub/Help/Right?helppagename=CSV_BitcoinHowTo.htm), για πελάτες στην Αμερική
 - [Expedia](http://www.expedia.com/Checkout/BitcoinTermsAndConditions) και στην Ελλάδα
 - [Περιοδικό Fortune](https://subscription.timeinc.com/storefront/site/fo-20for1999ccar1214bc.html)
-- [Wikipedia](https://wikimediafoundation.org/wiki/Ways_to_Give#bitcoin), για δωρεές
 - [UNICEF](https://www.unicef.org/press-releases/unicef-launches-cryptocurrency-fund)
 
 ### <a name="treasuries"></a>Ποιες εισηγμένες σε χρηματιστήριο εταιρείες έχουν μετατρέψει τα αποθεματικά τους σε Bitcoin;
@@ -117,7 +116,7 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 
 ### <a name="bitcoin.org"></a>Που μπορώ να μάθω περισσότερα για το Bitcoin;
 
-Η επίσημη σελίδα ενημέρωσης για το Bitcoin είναι το [bitcoin.org](https://bitcoin.org). Η σελίδα [Bitcoin Resources του Jameson Lopp](https://lopp.net/bitcoin.html) είναι επίσης πολύ χρήσιμη. Στα Αγγλικά, το [LearnBitcoin](https://www.learnbitcoin.com/journey) προσφέρει μια εισαγωγή στο Bitcoin σε έξι κεφάλαια.
+Η επίσημη σελίδα ενημέρωσης για το Bitcoin είναι το [bitcoin.org](https://bitcoin.org). Η σελίδα [Bitcoin Resources του Jameson Lopp](https://lopp.net/bitcoin.html) είναι επίσης πολύ χρήσιμη. Στα Αγγλικά, το [LearnBitcoin](https://www.learnbitcoin.com/journey) προσφέρει μια εισαγωγή στο Bitcoin σε έξι κεφάλαια. Στα Ελληνικά, το Cryptonomy εξηγεί [τι είναι το Bitcoin και πώς λειτουργεί](https://www.cryptonomy.gr/ekpaidefsi/btc-ti-einai-to-bitcoin).
 
 ### <a name="books"></a>Ποια βιβλία να διαβάσω για το Bitcoin;
 
@@ -224,7 +223,7 @@ title: Πως αγοράζω, πουλάω, ξοδεύω και δεχόμαι B
 
 ### <a name="tax"></a>Πώς φορολογούνται τα κρυπτονομίσματα στην Ελλάδα;
 
-Σύμφωνα με τον νόμο [5354/2026](https://search.et.gr/fek/?fekId=808028) τα κέρδη από τη ρευστοποίηση κρυπτονομισμάτων (crypto-to-fiat) φορολογούνται με 10% και το εισόδημα από δανεισμό, staking και yield farming φορολογείται με 15%. Ισχύει για τα κέρδη από 2027-01-01. Από την 2026-11-10 ισχύει αμνηστία 12 μηνών για τη δήλωση παλαιών κερδών, σύμφωνα με το άρθρο 49.
+Σύμφωνα με τον νόμο [5354/2026](https://search.et.gr/fek/?fekId=808028) τα κέρδη από τη ρευστοποίηση κρυπτονομισμάτων (crypto-to-fiat) φορολογούνται με 10% και το εισόδημα από δανεισμό, staking και yield farming φορολογείται με 15%. Ισχύει για τα κέρδη από 2027-01-01. Από την 2026-11-10 ισχύει αμνηστία 12 μηνών για τη δήλωση παλαιών κερδών, σύμφωνα με το άρθρο 49. Για μια εκτίμηση του φόρου υπάρχει ο δωρεάν [υπολογιστής του Cryptonomy](https://www.cryptonomy.gr/ergaleia/ypologistis-forou-kryptonomismaton).
 
 ### <a name="accounting"></a>Πώς αντιμετωπίζονται τα κρυπτονομίσματα στα Ελληνικά Λογιστικά Πρότυπα;
 
@@ -301,7 +300,7 @@ ii) στο πλαίσιο των Ε.Λ.Π. αποτιμάται στο αποσ�
 - Η [ACNT](https://acnt.gr) ασχολείται με θέματα φορολογίας κρυπτονομισμάτων
 - Το [stampd](https://stampd.io)
 - Το [BlockHero](https://blockhero.ai) portfolio tracker
-- Ένα από τα τρία ερευνητικά κέντρα της [IOHK](https://iohk.io/team/) βρίσκεται στην Αθήνα
+- Ένα από τα τρία ερευνητικά κέντρα της [IOHK](https://www.iog.io/) βρίσκεται στην Αθήνα
 - Η [Bcash Greece](https://bcash.gr) φτιάχνει Bitcoin ATMs
 - Η [mytracknet](https://www.mytracknet.com)
 - Η [BLOCK.CO](https://block.co)
